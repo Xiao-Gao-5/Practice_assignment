@@ -20,7 +20,6 @@ def perceptron(X, y, update_order, eta=1, max_epochs=50):
             yi = y[i]
             if yi * np.dot(w, xi) <= 0:
                 w += eta * yi * xi
-                w = w + np.random.randn(*w.shape) * 0.05
                 error_count += 1
                 updated = True
                 break
